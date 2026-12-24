@@ -16,14 +16,15 @@
 
 ## دانلود
 
-آخرین نسخه رو از بخش [Releases](https://github.com/Mamadtahatt/Filmino/releases) دانلود کن.
+آخرین نسخه رو میتونید از بخش [Releases](https://github.com/Mamadtahatt/Filmino/releases) دانلود کنید.
 
 ## ساخته‌شده با
 
 - Kotlin
 - Jetpack Compose
 - Media3 ExoPlayer
+- ❤️
 
-حداقل اندروید موردنیاز: اندروید ۷ (API 24)
+حداقل اندروید موردنیاز: +7
 
 </div>
